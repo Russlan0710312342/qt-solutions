@@ -30,7 +30,7 @@ public:
     QtServiceBase::ServiceFlags serviceFlags;
     QStringList args;
 
-    static class QtServiceBase *instance;
+    static QtServiceBase *instance;
 
     QtServiceController controller;
 
