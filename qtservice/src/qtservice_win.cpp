@@ -1,5 +1,17 @@
 // Copyright (C) 2013 Digia Plc and/or its subsidiary(-ies).
 // SPDX-License-Identifier: BSD-3-Clause
+#ifdef _WIN32
+#ifndef WIN32_LEAN_AND_MEAN
+#define WIN32_LEAN_AND_MEAN
+#endif
+
+#ifndef NOMINMAX
+#define NOMINMAX
+#endif
+
+#include <windows.h>
+#endif
+
 
 #include "qtservice.h"
 #include "qtservice_p.h"
